@@ -36,4 +36,4 @@ Thomas C. Annear
 J. Eli Asarian
 Nicholas Murphy
 Julian D Olden
-J.D. Tonkin
+Jonathan D. Tonkin
